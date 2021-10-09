@@ -17,6 +17,7 @@
 |----------------|-------------|-----------------------|
 | id             | integer     | not null, primary key |
 | albumId        | integer     | not null              |
+| title          | string(50) | not null              |
 | description    | string(500) | not null              |
 | imgUrl         | string(100) | not null              |
 | createdAt      | datetime    | not null              |
